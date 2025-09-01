@@ -1,0 +1,67 @@
+.container-general {
+    width: 90%;
+    max-width: 800px;
+    height: 500px;
+    background-color: white;
+    margin: 20px auto;
+    border: 2px solid black;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: row;
+    padding: 10px;
+    gap: 10px;
+    box-sizing: border-box;
+}
+
+.container-columnaizquierda {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1.5;
+    gap: 10px;
+}
+
+.container-fila2Columnaizquierda {
+    display: flex;
+    flex-direction: row;
+    flex-grow: 1;
+    gap: 10px;
+}
+
+.container-columnaderecha {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 0.7;
+    gap: 10px;
+}
+
+.container-hijo {
+    background-color: blue;
+    border-radius: 10px;
+    border: 2px solid black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 2em;
+    font-weight: bold;
+    color: black;
+}
+
+#A {
+    height: 100px;
+}
+
+#B {
+    flex-grow: 1.5
+}
+
+#C {
+    flex-grow: 2;
+}
+
+#D {
+    flex-grow: 3;
+}
+
+#E {
+    flex-grow: 1;
+}
